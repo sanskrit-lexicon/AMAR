@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23151274.svg)](https://doi.org/10.5281/zenodo.23151274)
 
-_Created: 30-01-2024 · Last updated: 11-07-2026_
+_Created: 30-01-2024 · Last updated: 28-12-2026_
 
 The **AMAR** repository converts the *Amarakośa* (*Nāmaliṅgānuśāsana*) of Amarasiṃha from its OCR Devanagari source into the Cologne Digital Sanskrit Lexicon (CDSL) plain-text format. The result, [amar.txt](https://github.com/sanskrit-lexicon/AMAR/blob/main/amar.txt), feeds into the CDSL build pipeline and the [csl-orig](https://github.com/sanskrit-lexicon/csl-orig) repository.
 
@@ -24,7 +24,7 @@ The *Amarakośa* is the most widely cited classical Sanskrit thesaurus, organise
 | [index.html](https://github.com/sanskrit-lexicon/AMAR/blob/main/index.html) | GitHub Pages landing page |
 | [CHANGELOG.md](https://github.com/sanskrit-lexicon/AMAR/blob/main/CHANGELOG.md) | Dated maintenance snapshots |
 | [CITATION.cff](https://github.com/sanskrit-lexicon/AMAR/blob/main/CITATION.cff) | CFF 1.2.0 academic citation metadata |
-| [LICENSE](https://github.com/sanskrit-lexicon/AMAR/blob/main/LICENSE) | CC-BY-SA-4.0 |
+| [LICENSE](https://github.com/sanskrit-lexicon/AMAR/blob/main/LICENSE) | GNU General Public License v2.0 (GPL-2.0) |
 
 ## Timeline
 

@@ -1,4 +1,4 @@
-_Created: 15-05-2026 · Last updated: 05-09-2026_
+_Created: 15-05-2026 · Last updated: 28-12-2026_
 
 # CLAUDE.md
 
@@ -24,7 +24,7 @@ The Amarakośa is a Sanskrit–Sanskrit kośa (synonym dictionary) organised int
 | `redo.sh` | Orchestration: convert → check invertibility → addinfo → prompt for copy |
 | `amar.txt` | Processed CDSL-format output (current published version) |
 | `CITATION.cff` | Academic citation metadata (CFF 1.2.0) |
-| `LICENSE` | CC-BY-SA-4.0 |
+| `LICENSE` | GNU General Public License v2.0 (GPL-2.0) |
 
 ## Pipeline
 
