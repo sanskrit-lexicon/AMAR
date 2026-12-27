@@ -1,4 +1,4 @@
-_Created: 13-06-2026 · Last updated: 05-09-2026_
+_Created: 13-06-2026 · Last updated: 28-12-2026_
 
 # Changelog
 
@@ -16,6 +16,12 @@ ready for a dated entry.
   graph (H6057) — 9,027 lemma nodes, 28,391 edges, giant component 55%, exact diameter 23
   (iFUB), MW headword coverage 91.6%, transitivity 0.880 vs 0.0060 degree-preserving null
   (146× thesaurusness lift). Report: `docs/AMAR_SYNONYM_GRAPH.md`.
+
+### Fixed
+- Corrected the license record from `CC-BY-SA-4.0` to GNU General Public License
+  v2.0 (GPL-2.0) in `README.md`, `CLAUDE.md`, `CITATION.cff`, and `index.html`,
+  matching the repository `LICENSE` (GPL v2, present since the initial commit
+  `7d064f3`, 30-01-2024) — issue #8 / H9322.
 
 ## [1.0.0] - 2026-06-13
 
